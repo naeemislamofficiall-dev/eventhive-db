@@ -11,7 +11,7 @@ The database stores users, events and bookings, and answers practical questions 
 The project shows relational design (primary keys, foreign keys, constraints) together with the four core SQL query types: joins, existence checks, filtering and grouping.
 
 ## Links
-- **ERD:** [EventHive ERD](https://drive.google.com/file/d/19eWJh8J6Mx9DrGXKEv3ojKmqw8Cv9pscK/view?usp=sharing)
+- **ERD:** [EventHive ERD](https://drive.google.com/file/d/1jMIWoL-8HEhI34GQI8dQcYtHW-sQQ28A/view)
 - **Viva video:** [EventHive Viva](https://drive.google.com/file/d/1Po0zTL6p7Y2-QBAjoQxvQPRLzTxOGxAr/view?usp=sharing)
 - **SQL queries:** [queries.sql](https://github.com/naeemislamofficiall-dev/eventhive-db)
 
